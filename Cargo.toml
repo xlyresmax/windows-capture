@@ -51,7 +51,7 @@ windows = { version = "0.61.3", features = [
 windows-future = "0.2.1"
 
 # Mutex optimization
-parking_lot = "0.12.4"
+parking_lot = "0.12.5"
 
 # Multithreading
 rayon = "1.10.0"

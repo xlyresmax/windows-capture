@@ -20,7 +20,7 @@ resolver = "2"
 
 [dependencies]
 # Windows API
-windows = { version = "0.61.3", features = [
+windows = { version = "0.62.0", features = [
     "Foundation_Metadata",
     "Foundation",
     "Graphics_Capture",
